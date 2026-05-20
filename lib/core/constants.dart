@@ -1,0 +1,166 @@
+import 'package:flutter/material.dart';
+
+class AppColors {
+  static const primary = Color(0xFF00C853);
+  static const secondary = Color(0xFF1565C0);
+  static const accent = Color(0xFFFF6F00);
+  static const background = Color(0xFFF1F8E9);
+  static const card = Color(0xFFFFFFFF);
+  static const textPrimary = Color(0xFF1B2631);
+  static const textSecondary = Color(0xFF5D6D7E);
+  static const success = Color(0xFF43A047);
+  static const warning = Color(0xFFFB8C00);
+  static const error = Color(0xFFE53935);
+}
+
+class AppConstants {
+  static const apiBaseUrl = 'http://10.24.2.50/climate_api';
+  static const languageKey = 'app_language';
+  static const userIdKey = 'user_id';
+  static const usernameKey = 'username';
+  static const emailKey = 'email';
+  static const createdAtKey = 'created_at';
+  static const tokenKey = 'auth_token';
+}
+
+const Map<String, Map<String, String>> tr = {
+  'ar': {
+    'appName': 'مكافح المناخ',
+    'agency': 'الوكالة الوطنية لحماية المحيط',
+    'chooseLanguage': 'اختر اللغة',
+    'arabic': 'العربية 🇹🇳',
+    'french': 'Français 🇫🇷',
+    'login': 'تسجيل الدخول',
+    'register': 'إنشاء حساب',
+    'createAccount': 'إنشاء الحساب',
+    'email': 'البريد الإلكتروني',
+    'password': 'كلمة المرور',
+    'confirmPassword': 'تأكيد كلمة المرور',
+    'username': 'اسم المستخدم',
+    'noAccount': 'ليس لديك حساب؟ أنشئ حساباً',
+    'haveAccount': 'لديك حساب؟ سجّل الدخول',
+    'required': 'يرجى ملء كل الخانات',
+    'invalidEmail': 'البريد الإلكتروني غير صحيح',
+    'passwordMismatch': 'كلمتا المرور غير متطابقتين',
+    'shortUsername': 'اسم المستخدم يجب أن يكون 3 أحرف على الأقل',
+    'loginFailed': 'تعذر تسجيل الدخول. تحقق من البيانات.',
+    'registerFailed': 'تعذر إنشاء الحساب.',
+    'serverError': 'الخادم غير متاح حالياً',
+    'retry': 'إعادة المحاولة',
+    'offlineTitle': 'الاتصال بالخادم غير متاح',
+    'offlineBody': 'تأكد من تشغيل Laragon وواجهة API ثم حاول مجدداً.',
+    'welcome': 'مرحباً',
+    'totalScore': 'المجموع',
+    'play': 'العب',
+    'leaderboard': 'لوحة المتصدرين',
+    'profile': 'الملف الشخصي',
+    'settings': 'الإعدادات',
+    'changeLanguage': 'تغيير اللغة',
+    'levels': 'المراحل',
+    'locked': 'مغلق',
+    'level': 'المرحلة',
+    'score': 'النقاط',
+    'correct': 'رائع! إجابة صحيحة',
+    'wrong': 'حاول مرة أخرى. الإجابة الصحيحة:',
+    'next': 'التالي',
+    'finish': 'إنهاء',
+    'results': 'النتائج',
+    'starsEarned': 'النجوم المكتسبة',
+    'playAgain': 'إعادة اللعب',
+    'nextLevel': 'المرحلة التالية',
+    'backToLevels': 'العودة للمراحل',
+    'scoreSavedWarning': 'تم حفظ تقدمك محلياً، وسنحاول إرسال النقاط لاحقاً.',
+    'rank': 'الترتيب',
+    'player': 'اللاعب',
+    'completed': 'المراحل المكتملة',
+    'pullRefresh': 'اسحب للتحديث',
+    'joinDate': 'تاريخ الانضمام',
+    'progress': 'التقدم',
+    'notPlayed': 'لم تُلعب بعد',
+    'logout': 'تسجيل الخروج',
+    'level1Title': 'تقليل غازات الاحتباس الحراري',
+    'level2Title': 'الانتقال إلى الطاقة المتجددة',
+    'level3Title': 'التكيف مع الكوارث الطبيعية',
+    'level4Title': 'الحفاظ على الأنظمة البيئية',
+    'level1Goal': 'قلّل ثاني أكسيد الكربون من الصناعة والنقل.',
+    'level2Goal': 'استبدل الوقود الأحفوري بطاقة نظيفة.',
+    'level3Goal': 'احمِ المجتمعات من مخاطر المناخ.',
+    'level4Goal': 'استعد المواطن الطبيعية المهددة.',
+    'correctAnswer': 'الإجابة الصحيحة',
+    'resumeLevel': 'متابعة المرحلة',
+    'restartLevel': 'البدء من جديد',
+    'resumeMessage': 'لديك تقدم محفوظ في هذه المرحلة.',
+    'continue': 'متابعة',
+  },
+  'fr': {
+    'appName': 'Climate Fighter',
+    'agency': 'Agence Nationale de Protection de l’Environnement',
+    'chooseLanguage': 'Choisis ta langue',
+    'arabic': 'العربية 🇹🇳',
+    'french': 'Français 🇫🇷',
+    'login': 'Connexion',
+    'register': 'Inscription',
+    'createAccount': 'Créer un compte',
+    'email': 'E-mail',
+    'password': 'Mot de passe',
+    'confirmPassword': 'Confirmer le mot de passe',
+    'username': 'Nom d’utilisateur',
+    'noAccount': 'Pas de compte ? Inscris-toi',
+    'haveAccount': 'Déjà un compte ? Connecte-toi',
+    'required': 'Tous les champs sont obligatoires',
+    'invalidEmail': 'Adresse e-mail invalide',
+    'passwordMismatch': 'Les mots de passe ne correspondent pas',
+    'shortUsername': 'Le nom doit contenir au moins 3 caractères',
+    'loginFailed': 'Connexion impossible. Vérifie tes informations.',
+    'registerFailed': 'Inscription impossible.',
+    'serverError': 'Le serveur est indisponible',
+    'retry': 'Réessayer',
+    'offlineTitle': 'Impossible de joindre le serveur',
+    'offlineBody': 'Vérifie que Laragon et l’API sont lancés, puis réessaie.',
+    'welcome': 'Bonjour',
+    'totalScore': 'Score total',
+    'play': 'Jouer',
+    'leaderboard': 'Classement',
+    'profile': 'Profil',
+    'settings': 'Paramètres',
+    'changeLanguage': 'Changer de langue',
+    'levels': 'Niveaux',
+    'locked': 'Verrouillé',
+    'level': 'Niveau',
+    'score': 'Score',
+    'correct': 'Bravo ! Bonne réponse',
+    'wrong': 'Essaie encore. La bonne réponse :',
+    'next': 'Suivant',
+    'finish': 'Terminer',
+    'results': 'Résultats',
+    'starsEarned': 'Étoiles gagnées',
+    'playAgain': 'Rejouer',
+    'nextLevel': 'Niveau suivant',
+    'backToLevels': 'Retour aux niveaux',
+    'scoreSavedWarning': 'Ton progrès est gardé, nous réessaierons bientôt.',
+    'rank': 'Rang',
+    'player': 'Joueur',
+    'completed': 'Niveaux terminés',
+    'pullRefresh': 'Tire pour actualiser',
+    'joinDate': 'Date d’inscription',
+    'progress': 'Progression',
+    'notPlayed': 'Pas encore joué',
+    'logout': 'Déconnexion',
+    'level1Title': 'Réduire les gaz à effet de serre',
+    'level2Title': 'Transition vers les énergies renouvelables',
+    'level3Title': 'S’adapter aux catastrophes naturelles',
+    'level4Title': 'Préserver les écosystèmes',
+    'level1Goal': 'Réduis le CO2 de l’industrie et du transport.',
+    'level2Goal': 'Remplace les énergies fossiles par du propre.',
+    'level3Goal': 'Protège les communautés des risques climatiques.',
+    'level4Goal': 'Restaure les habitats menacés.',
+    'correctAnswer': 'Bonne réponse',
+    'resumeLevel': 'Continuer le niveau',
+    'restartLevel': 'Recommencer',
+    'resumeMessage': 'Tu as une progression sauvegardée dans ce niveau.',
+    'continue': 'Continuer',
+  },
+};
+
+String t(String language, String key) =>
+    tr[language]?[key] ?? tr['fr']?[key] ?? key;
